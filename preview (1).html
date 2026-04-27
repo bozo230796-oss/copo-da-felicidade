@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Copo da Felicidade</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 2.4em;
+    background: linear-gradient(90deg, #ff4da6, #ff80bf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1.1em;
+    color: #ccc;
+}
+
+/* BENEFÍCIOS */
+.benefits {
+    margin-top: 40px;
+}
+
+.benefits h2 {
+    color: #ff66b2;
+    margin-bottom: 15px;
+}
+
+.benefits ul {
+    list-style: none;
+}
+
+.benefits li {
+    background: #141414;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #ff4da6;
+}
+
+/* TESTEMUNHOS */
+.testimonials {
+    margin-top: 40px;
+}
+
+.testimonials h2 {
+    color: #ff66b2;
+    margin-bottom: 15px;
+}
+
+.testimonial {
+    background: #141414;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 0 10px rgba(255, 77, 166, 0.1);
+}
+
+.testimonial strong {
+    display: block;
+    margin-top: 10px;
+    color: #ff99cc;
+}
+
+/* BOTÃO */
+.btn {
+    display: block;
+    text-align: center;
+    margin: 40px 0;
+    padding: 16px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1.2em;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(90deg, #ff4da6, #ff1a8c);
+    box-shadow: 0 0 15px rgba(255, 77, 166, 0.5);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+
+/* BOTÃO FIXO MOBILE */
+.fixed-btn {
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    display: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+    border-top: 1px solid #222;
+}
+
+/* RESPONSIVO */
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 1.8em;
+    }
+
+    .fixed-btn {
+        display: block;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <section class="hero">
+        <h1>O Doce Que Está Viralizando e Encantando Todo Mundo 💖</h1>
+        <p>
+            Experimente o <strong>Copo da Felicidade</strong> mais cremoso, bonito e irresistível que você já viu!
+        </p>
+    </section>
+
+    <section class="benefits">
+        <h2>Por que você vai amar:</h2>
+        <ul>
+            <li>🍫 Sabor intenso e viciante desde a primeira colher</li>
+            <li>🥄 Camadas super recheadas e bem servidas</li>
+            <li>📸 Visual perfeito para fotos e redes sociais</li>
+            <li>🎉 Ideal para festas, presentes ou aquele mimo especial</li>
+            <li>💎 Produção artesanal com ingredientes selecionados</li>
+        </ul>
+    </section>
+
+    <section class="testimonials">
+        <h2>Clientes apaixonados:</h2>
+
+        <div class="testimonial">
+            <p>"Sério, é o melhor doce que já pedi! Chegou lindo e delicioso 😍"</p>
+            <strong>— Ana Paula</strong>
+        </div>
+
+        <div class="testimonial">
+            <p>"Muito bem recheado, dá pra sentir a qualidade. Recomendo demais!"</p>
+            <strong>— Carlos Henrique</strong>
+        </div>
+
+        <div class="testimonial">
+            <p>"Viciante! Já pedi várias vezes e sempre surpreende 💖"</p>
+            <strong>— Juliana Souza</strong>
+        </div>
+
+    </section>
+
+    <a class="btn" href="https://wa.me/55042999556854?text=Quero%20garantir%20meu%20Copo%20da%20Felicidade%20agora!" target="_blank">
+        ⚡ PEDIR AGORA ANTES QUE ESGOTE!
+    </a>
+
+</div>
+
+<!-- BOTÃO FIXO MOBILE -->
+<a class="btn fixed-btn" href="https://wa.me/55042999556854?text=Quero%20garantir%20meu%20Copo%20da%20Felicidade%20agora!" target="_blank">
+    💬 Comprar pelo WhatsApp
+</a>
+
+<footer>
+    <p><strong>Rayanne Santos</strong></p>
+    <p>@deliciasdaray</p>
+</footer>
+
+</body>
+</html>
